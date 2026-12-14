@@ -1,0 +1,7 @@
+$ python3 verifier/verify_release.py work/missing-signature fixtures/test-signing-key.pub.pem 1.0.9
+artifact=artifact.bin
+version=1.0.9
+floor=1.0.9
+manifest_sha256=141a3236614e4c1fb29b2eff5b62c7f0221828a609b8db9c1d0c6de1d586492c
+REJECT missing-signature
+exit_code=2

@@ -1,0 +1,11 @@
+$ python3 verifier/verify_release.py work/valid fixtures/test-signing-key.pub.pem 1.0.9
+artifact=artifact.bin
+version=1.0.9
+floor=1.0.9
+manifest_sha256=141a3236614e4c1fb29b2eff5b62c7f0221828a609b8db9c1d0c6de1d586492c
+signature_bytes=64
+openssl_verify_exit=0
+artifact_sha256=6f9b82327f17a336ebdeef57ce1345b14e4eb7778e6c0b9e53a98a70742346ee
+manifest_digest=6f9b82327f17a336ebdeef57ce1345b14e4eb7778e6c0b9e53a98a70742346ee
+ACCEPT
+exit_code=0

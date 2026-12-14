@@ -1,0 +1,11 @@
+$ python3 verifier/verify_release.py work/rollback fixtures/test-signing-key.pub.pem 1.0.9
+artifact=artifact.bin
+version=1.0.8
+floor=1.0.9
+manifest_sha256=e2bcb90d8ef2b79037d288c2eecaf0ab7069c2dd19d3efb1cc948221b9689164
+signature_bytes=64
+openssl_verify_exit=0
+artifact_sha256=6f9b82327f17a336ebdeef57ce1345b14e4eb7778e6c0b9e53a98a70742346ee
+manifest_digest=6f9b82327f17a336ebdeef57ce1345b14e4eb7778e6c0b9e53a98a70742346ee
+REJECT rollback
+exit_code=2
